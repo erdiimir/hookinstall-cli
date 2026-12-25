@@ -28,6 +28,7 @@ Sample output:
 
 - A file with no suffix and a dot in its name is skipped rather than renamed.
 - `--git-dir` points at a worktree or a custom clone location.
+- `core.hooksPath` moves hooks out of `.git/hooks`; point `--git-dir` at that location.
 - Install is not atomic; a failed copy leaves earlier hooks in place.
 - Hook scripts still need a shebang line to run on every platform.
 
